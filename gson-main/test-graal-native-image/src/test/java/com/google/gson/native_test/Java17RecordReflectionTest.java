@@ -28,7 +28,7 @@ import java.io.IOException;
 import org.junit.jupiter.api.Test;
 
 class Java17RecordReflectionTest {
-  static record PublicRecord(int i) {}
+  record PublicRecord(int i) {}
 
   @Test
   void testPublicRecord() {
